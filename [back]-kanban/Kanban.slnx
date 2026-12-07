@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Kanban.Api/Kanban.Api.csproj" />
+  <Project Path="Kanban.Application/Kanban.Application.csproj" />
+  <Project Path="Kanban.Domain.Tests/Kanban.Domain.Tests.csproj" />
+  <Project Path="Kanban.Domain/Kanban.Domain.csproj" />
+  <Project Path="Kanban.Infrastructure/Kanban.Infrastructure.csproj" />
+</Solution>
